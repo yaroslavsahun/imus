@@ -1,0 +1,110 @@
+{
+  "num_stands": 5,
+  "num_crews": 3,
+  "num_xray": 4,
+  "num_docks": 6,
+  "warehouse_capacity": 400,
+  "aircraft_schedule": [
+    2.0,
+    2.2,
+    2.0,
+    1.6,
+    1.2,
+    0.8,
+    0.6,
+    0.6,
+    0.8,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.2,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0,
+    2.2,
+    2.4,
+    2.2
+  ],
+  "truck_schedule": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    4,
+    6,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    8,
+    7,
+    6,
+    4,
+    3,
+    2,
+    1,
+    1
+  ],
+  "flow_multiplier": 1.0,
+  "uld_per_aircraft": [
+    [
+      4,
+      0.25
+    ],
+    [
+      8,
+      0.35
+    ],
+    [
+      12,
+      0.25
+    ],
+    [
+      16,
+      0.15
+    ]
+  ],
+  "uld_per_truck": [
+    [
+      1,
+      0.4
+    ],
+    [
+      2,
+      0.4
+    ],
+    [
+      3,
+      0.2
+    ]
+  ],
+  "crew_setup_time": 10.0,
+  "handling_time_mean": 2.5,
+  "handling_time_std": 0.5,
+  "transfer_time_min": 5.0,
+  "transfer_time_max": 15.0,
+  "xray_time_mean": 6.0,
+  "dock_unload_mean": 8.0,
+  "dock_unload_std": 2.0,
+  "dock_load_min": 8.0,
+  "dock_load_max": 12.0,
+  "pickup_delay_mean": 240.0,
+  "export_deadline": 480.0,
+  "xray_mttf": 480.0,
+  "xray_repair_mean": 30.0,
+  "warmup_days": 1,
+  "run_days": 7,
+  "monitor_step": 5.0,
+  "seed": 2026
+}
